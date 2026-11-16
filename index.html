@@ -539,10 +539,15 @@
           <a href="https://github.com/khorihutama/tumbuh-kembang" target="_blank" rel="noopener" class="badge code">GitHub ↗</a>
         </div>
       </div>
-      <p style="margin:0 0 14px;">A mobile-friendly, unofficial screening app based on Denver II-style milestones for children 0–72 months. Covers personal-social, fine motor-adaptive, language, and gross motor, with chart and scoring views, corrected age, and an English/Indonesian toggle. No account, backend, or build step.</p>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Challenge</h3>
+      <p style="margin:0 0 14px;">Screening a child against Denver II-style milestones means working through item age bands by hand, and paper charts are awkward to use on a phone during a short visit. The goal was a screening aid that opens on a phone, shows only the items that matter for the child's age, and turns the answers into a clear Normal, Suspect, or Untestable result without an account or a backend.</p>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Solution</h3>
+      <p style="margin:0 0 14px;">Built a static, mobile-first app with 108 representative milestones across the four Denver II sectors — Personal–Social, Fine Motor–Adaptive, Language, and Gross Motor — each carrying 25th, 50th, 75th, and 90th percentile ages. The checklist groups items into expected by now, due around now, and coming up next, while a windowed chart view draws one bar per item so the full chart stays readable on a phone screen. Scoring follows the Denver II method in simplified form: a Fail on an expected item is a Delay, a Fail in the 75–90% band is a Caution, and a Refusal makes the result Untestable. Premature births under 24 months use corrected age, and the interface toggles between English and Indonesian.</p>
       <div class="tags">
         <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span>
       </div>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Outcome</h3>
+      <p style="margin:0;">Ships as plain HTML, CSS, and JavaScript with no build step, backend, or database, so it deploys unchanged to GitHub Pages and stays a single static site. Screening history lives in page memory for comparing repeat screenings in one session, and nothing is sent to a server. It remains an unofficial screening aid for education and screening support, not a diagnosis.</p>
     </div>
 
     <div class="proj-card">
@@ -550,14 +555,20 @@
         <h3 style="font-size:16px; font-family:var(--sans); margin:0;">GajiART — payroll &amp; cash-advance calculator</h3>
         <div class="proj-badges">
           <span class="badge event">TypeScript · React</span>
+          <a href="https://gaji-art.bytama.my.id/" target="_blank" rel="noopener" class="badge live">Live Demo ↗</a>
           <a href="https://github.com/khorihutama/gaji-art" target="_blank" rel="noopener" class="badge code">GitHub ↗</a>
         </div>
       </div>
-      <p style="margin:0 0 14px;">A mobile-first calculator for household-assistant (ART) pay and cash advances. Tracks monthly salary, attendance, deductions, and carry-over balances; data stays in the browser with JSON export/import. No login or backend.</p>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Challenge</h3>
+      <p style="margin:0 0 14px;">Household assistants in Indonesia are usually paid a monthly salary while working every day, and they often take cash advances before that month's pay has accrued. Tracking this by hand leaves two questions open at any moment: how much pay has accrued so far, and how far a cash advance has pushed the balance into debt. A spreadsheet handles it until someone needs the answer on a phone, between payments.</p>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Solution</h3>
+      <p style="margin:0 0 14px;">Built a mobile-first React app that accrues pay per calendar day: monthly salary divided by the days in that month, multiplied by days present, with attendance marked on a monthly calendar where only absent days are tapped. Cash advances and repayments are recorded by date, amount, type, and method, and the cumulative balance carries any negative amount forward as debt into the next month's opening balance. A recap view shows opening balance, accrued pay, amount taken, and closing balance per worker and month, with the full withdrawal history in a sortable table.</p>
       <div class="tags">
         <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span>
         <span class="tag">TanStack Router/Query/Form/Table</span><span class="tag">Tailwind CSS</span><span class="tag">Zod</span>
       </div>
+      <h3 style="font-size:12px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); font-family:var(--mono); margin:14px 0 6px;">Outcome</h3>
+      <p style="margin:0;">Runs entirely in the browser with no login, backend, or server cost: data lives in localStorage and moves between devices through a validated JSON export and import. The salary engine is covered by Vitest unit tests, and the app works on a phone with no setup — add a worker, mark absences, and record a cash advance to see the balance update.</p>
     </div>
 
     <div class="proj-card">
