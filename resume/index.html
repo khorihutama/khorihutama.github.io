@@ -3,56 +3,246 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Khori Hutama — Resume</title>
-<meta name="description" content="Resume — Khori Hutama, Backend Engineer.">
+<title>Resume — Bukhori Abdul Aziz Hutama (Khori Hutama) · Backend Engineer &amp; AppSec Practitioner</title>
+<meta name="description" content="Resume of Bukhori Abdul Aziz Hutama (Khori Hutama), Backend Engineer &amp; AppSec Practitioner: NestJS, Go, PostgreSQL, Kubernetes, and application security.">
+<link rel="canonical" href="https://bytama.my.id/resume/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://bytama.my.id/resume/">
+<meta property="og:title" content="Bukhori Abdul Aziz Hutama — Backend Engineer &amp; AppSec Practitioner">
+<meta property="og:description" content="Backend Engineer &amp; AppSec Practitioner — experience, skills, projects, and education. Printable as A4.">
+<meta property="og:image" content="https://bytama.my.id/og.png">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-
-<!-- Replace YOUR_DRIVE_PDF_LINK below with your actual Google Drive share link -->
-<meta http-equiv="refresh" content="0; url=YOUR_DRIVE_PDF_LINK">
-<link rel="canonical" href="YOUR_DRIVE_PDF_LINK">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F5F7FA; --panel:#FFFFFF; --border:#DFE5EC; --border-strong:#C7D0DB;
-    --ink:#121A24; --ink-soft:#5B6B7F; --get:#2F6FED; --get-bg:#E8F0FE;
+    --ink:#121A24; --ink-soft:#5B6B7F; --ink-faint:#6B7A8C; --get:#2F6FED; --get-bg:#E8F0FE;
+    --contrast-bg:#121A24; --contrast-text:#FFFFFF;
     --mono:'JetBrains Mono', ui-monospace, monospace; --sans:'Inter', -apple-system, sans-serif;
   }
   @media (prefers-color-scheme: dark){
     :root{ --bg:#0B0F14; --panel:#12181F; --border:#232B35; --border-strong:#333D4A;
-      --ink:#E7ECF2; --ink-soft:#9AA7B5; --get:#6C9FFF; --get-bg:#152238; }
+      --ink:#E7ECF2; --ink-soft:#9AA7B5; --ink-faint:#8592A1; --get:#6C9FFF; --get-bg:#152238;
+      --contrast-bg:#E7ECF2; --contrast-text:#0B0F14; }
   }
   *{box-sizing:border-box;}
-  body{
-    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-    background:var(--bg); color:var(--ink); font-family:var(--sans); text-align:center; padding:24px;
+  body{margin:0; background:var(--bg); color:var(--ink); font:400 16px/1.6 var(--sans); -webkit-font-smoothing:antialiased;}
+  a{color:var(--get); text-underline-offset:3px;}
+  .wrap{max-width:860px; margin:0 auto; padding:0 20px;}
+  .topbar{background:var(--panel); border-bottom:1px solid var(--border);}
+  .topbar .wrap{display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; min-height:56px;}
+  .topbar a{font:600 13px var(--mono); text-decoration:none; display:inline-flex; align-items:center; min-height:44px;}
+  .topbar .spacer{flex:1;}
+  .eyebrow{display:flex; gap:10px; align-items:center; font:500 12.5px var(--mono); color:var(--ink-faint); margin:36px 0 12px;}
+  .verb{font:700 10.5px var(--mono); padding:2px 6px; border-radius:4px; color:var(--get); background:var(--get-bg);}
+  h1{font-size:clamp(28px,5vw,38px); line-height:1.15; margin:0 0 6px; letter-spacing:-.01em;}
+  .cv-sub{font:600 15px var(--sans); margin:0 0 4px;}
+  .cv-headline{font:500 13.5px var(--mono); color:var(--ink-soft); margin:0 0 14px;}
+  .cv-contact{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:0 18px;}
+  .cv-contact li{display:flex; align-items:center; gap:6px; font:500 13.5px var(--mono); color:var(--ink-soft);}
+  .cv-contact a{display:inline-flex; align-items:center; min-height:44px; overflow-wrap:anywhere;}
+  .cv-k{color:var(--ink-faint);}
+  .actions{display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 8px;}
+  .btn{display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:6px; font:600 13px var(--mono); text-decoration:none; color:var(--ink); background:var(--panel); border:1px solid var(--border-strong); cursor:pointer;}
+  .btn.primary{background:var(--contrast-bg); color:var(--contrast-text); border-color:var(--contrast-bg);}
+  [hidden]{display:none !important;}
+  section{padding:24px 0; border-top:1px solid var(--border);}
+  h2{font:700 13px var(--mono); text-transform:uppercase; letter-spacing:.08em; color:var(--get); margin:0 0 14px;}
+  h3{font-size:16px; margin:0; line-height:1.3;}
+  p{margin:0; color:var(--ink-soft);}
+  .cv-item{padding:14px 0 6px; border-top:1px solid var(--border);}
+  .cv-item:first-of-type{border-top:0; padding-top:0;}
+  .cv-item-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:2px 16px; margin-bottom:8px;}
+  .cv-meta{font:500 12.5px var(--mono); color:var(--ink-faint);}
+  .log{list-style:none; margin:0; padding:0;}
+  .log li{position:relative; padding-left:20px; margin-bottom:8px; color:var(--ink-soft); font-size:15px;}
+  .log li::before{content:"›"; position:absolute; left:0; color:var(--get); font:700 15px var(--mono);}
+  .cv-links{font:500 12.5px var(--mono); margin-top:4px; overflow-wrap:anywhere;}
+  .cv-links a{display:inline-flex; align-items:center; min-height:44px;}
+  .cv-skills{margin:0; display:grid; gap:8px;}
+  .cv-skills div{display:grid; grid-template-columns:220px 1fr; gap:12px;}
+  .cv-skills dt{font:600 12.5px var(--mono); color:var(--ink-faint);}
+  .cv-skills dd{margin:0; font-size:15px;}
+  footer{padding:24px 0 40px; text-align:center; font:500 12.5px var(--mono); color:var(--ink-faint);}
+  footer a{display:inline-flex; align-items:center; min-height:44px; padding:0 6px;}
+  @media (max-width:640px){ .cv-skills div{grid-template-columns:1fr; gap:2px;} .eyebrow{margin-top:24px;} }
+  @media print{
+    @page{size:A4; margin:12mm 14mm;}
+    :root{--bg:#fff; --panel:#fff; --border:#c8c8c8; --ink:#000; --ink-soft:#1f1f1f; --ink-faint:#444; --get:#000; --get-bg:#fff;}
+    body{background:#fff; color:#000; font-size:9.6pt; line-height:1.3;}
+    .topbar, .actions, footer, .eyebrow, .role{display:none !important;}
+    a{color:#000; text-decoration:none;}
+    .wrap{max-width:none; padding:0;}
+    section{padding:3pt 0; border:0;}
+    h1{font-size:18pt; margin:0 0 1pt;}
+    h2{font-size:10pt; color:#000; border-bottom:1px solid #000; padding-bottom:1pt; margin:3pt 0 4pt; break-after:avoid;}
+    .cv-sub{font-size:10.5pt; margin:0;} .cv-headline{font-size:9pt; margin-bottom:2pt;}
+    .cv-contact{gap:0 10pt;} .cv-contact li, .cv-meta, .cv-links, .cv-skills dt{font-size:8.6pt;}
+    .cv-contact a, .cv-links a{min-height:0;}
+    .cv-item{break-inside:avoid; padding:3pt 0 1pt; border-top:0;}
+    .cv-item-head{margin-bottom:1pt;} h3{font-size:10pt;}
+    .log li{font-size:9.3pt; line-height:1.3; margin-bottom:1pt; padding-left:11pt;}
+    .log li::before{font-size:9.3pt;}
+    .cv-skills{gap:1pt;} .cv-skills div{grid-template-columns:44mm 1fr; break-inside:avoid;} .cv-skills dd{font-size:9.3pt;}
+    .cv-links{margin-top:1pt;} p{color:#000;}
   }
-  .card{
-    background:var(--panel); border:1px solid var(--border); border-radius:10px;
-    padding:36px 32px; max-width:380px;
-  }
-  .spinner{
-    width:22px; height:22px; margin:0 auto 18px; border-radius:50%;
-    border:2.5px solid var(--border-strong); border-top-color:var(--get);
-    animation:spin .8s linear infinite;
-  }
-  @keyframes spin{to{transform:rotate(360deg);}}
-  @media (prefers-reduced-motion: reduce){ .spinner{animation:none;} }
-  p{margin:0 0 6px; font-family:var(--mono); font-size:13px; color:var(--ink-soft);}
-  a{font-family:var(--mono); font-size:13px; color:var(--get); text-decoration:none;}
-  a:hover{text-decoration:underline;}
 </style>
 </head>
 <body>
-  <div class="card">
-    <div class="spinner" aria-hidden="true"></div>
-    <p>Redirecting to resume…</p>
-    <a href="YOUR_DRIVE_PDF_LINK">Click here if it doesn't open automatically</a>
+<header class="topbar">
+  <div class="wrap">
+    <a href="../">← khorihutama.github.io</a>
+    <span class="spacer"></span>
+    <a href="https://bytama.my.id/resume/">bytama.my.id/resume ↗</a>
   </div>
-  <script>
-    location.replace("YOUR_DRIVE_PDF_LINK");
-  </script>
+</header>
+
+<main class="wrap">
+  <section class="cv-head" aria-labelledby="h1">
+    <div class="eyebrow"><span class="verb">GET</span><span>/resume</span><span class="role">· updated 19 Nov 2026</span></div>
+    <h1 id="h1">Bukhori Abdul Aziz Hutama</h1>
+    <p class="cv-sub">Khori Hutama · Backend Engineer &amp; AppSec Practitioner</p>
+    <p class="cv-headline">NestJS · Go · PostgreSQL · Kubernetes · Application security</p>
+    <ul class="cv-contact">
+      <li><span class="cv-k">email</span> <a href="mailto:khori@bytama.my.id">khori@bytama.my.id</a></li>
+      <li><span class="cv-k">web</span> <a href="https://bytama.my.id/" target="_blank" rel="noopener">bytama.my.id</a></li>
+      <li><span class="cv-k">github</span> <a href="https://github.com/khorihutama" target="_blank" rel="noopener">github.com/khorihutama</a></li>
+      <li><span class="cv-k">linkedin</span> <a href="https://linkedin.com/in/bukhoriabdul" target="_blank" rel="noopener">linkedin.com/in/bukhoriabdul</a></li>
+      <li><span class="cv-k">blog</span> <a href="https://blog.bytama.my.id/" target="_blank" rel="noopener">blog.bytama.my.id</a></li>
+    </ul>
+    <div class="actions">
+      <button class="btn primary" type="button" id="print" hidden>Print / Save PDF</button>
+      <a class="btn" href="../">← Portfolio</a>
+      <a class="btn" href="https://bytama.my.id/resume/">bytama.my.id/resume</a>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-summary">
+    <h2 id="h-summary">Summary</h2>
+    <p>Backend Engineer with 5+ years designing and building backend systems in NestJS, TypeScript, Go (Gin), Python, PostgreSQL, Redis, Prisma, RabbitMQ, and Kubernetes. Develops RESTful and GraphQL APIs and distributed services for production applications with over 10,000 daily active users, plus event-driven workflows with verified concurrency control. Strong background in application security and secure software engineering.</p>
+  </section>
+
+  <section aria-labelledby="h-experience">
+    <h2 id="h-experience">Experience</h2>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Engineer (Cybersecurity) — Xcidic</h3><p class="cv-meta">Sep 2023 – Present · Remote</p></div>
+      <ul class="log">
+        <li>Built an Application Security Dashboard using NestJS, PostgreSQL, and Prisma, designing backend APIs, schedulers, and asynchronous workflows to automate vulnerability management across 15+ security engagements.</li>
+        <li>Developed REST APIs integrating SAST, DAST, ASM, and SCA platforms with centralized vulnerability tracking and risk scoring.</li>
+        <li>Designed backend services for report generation, task scheduling, and data aggregation to improve assessment efficiency and operational visibility.</li>
+        <li>Developed Python automation scripts for network scanning, IoT communication analysis, and other repetitive operational tasks.</li>
+        <li>Built and integrated a multi-agent LLM pipeline that automated validation and deduplication of DAST findings using parallel specialist agents and an LLM reviewer.</li>
+        <li>Performed manual and automated application security assessments on production web applications and APIs, identifying and validating 100+ vulnerabilities.</li>
+        <li>Produced technical security reports with CVSS scoring and collaborated with development teams to implement secure coding practices and remediate vulnerabilities.</li>
+      </ul>
+    </article>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Software Developer — Xcidic</h3><p class="cv-meta">Sep 2021 – Sep 2023 · Remote</p></div>
+      <ul class="log">
+        <li>Developed scalable RESTful and GraphQL APIs using NestJS, TypeScript, PostgreSQL, and Prisma.</li>
+        <li>Designed integrations with Midtrans, Xendit, Firebase, and third-party APIs, implementing JWT authentication, RBAC authorization, request validation, and robust error handling.</li>
+        <li>Built asynchronous backend services using RabbitMQ and Firebase Realtime Database to support event-driven architecture.</li>
+        <li>Migrated messaging infrastructure supporting approximately 10,000 daily active users from a third-party messaging platform to Firebase Realtime Database, reducing operational costs while improving reliability.</li>
+        <li>Managed Dockerized applications and Kubernetes deployments, monitoring production services and ensuring high availability.</li>
+        <li>Optimized backend performance and collaborated with cross-functional teams to design scalable application architecture.</li>
+      </ul>
+    </article>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Full-stack Developer — Widya Imersif Teknologi</h3><p class="cv-meta">Aug 2020 – Aug 2021 · Yogyakarta, Indonesia</p></div>
+      <ul class="log">
+        <li>Developed and maintained the company&#39;s profile website using Vue.js.</li>
+        <li>Developed RESTful APIs using CodeIgniter and Express.js to integrate HRIS with facial recognition and thermal imaging devices.</li>
+        <li>Implemented basic WebRTC video room functionality for real-time communication.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-skills">
+    <h2 id="h-skills">Skills</h2>
+    <dl class="cv-skills">
+      <div><dt>Languages</dt><dd>TypeScript, JavaScript, PHP, Python, Go</dd></div>
+      <div><dt>Backend</dt><dd>NestJS, Express.js, Gin</dd></div>
+      <div><dt>Database &amp; ORM</dt><dd>PostgreSQL, MySQL, MongoDB, Redis, Prisma ORM, Firebase Realtime Database</dd></div>
+      <div><dt>Messaging &amp; Event Processing</dt><dd>RabbitMQ</dd></div>
+      <div><dt>Cloud &amp; DevOps</dt><dd>Docker, Kubernetes, Linux</dd></div>
+      <div><dt>API &amp; Tools</dt><dd>RESTful APIs, GraphQL, Swagger/OpenAPI, JWT, Git, Postman</dd></div>
+      <div><dt>Security</dt><dd>Application Security, OWASP Top 10</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="h-projects">
+    <h2 id="h-projects">Projects</h2>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Kelana — travel reservation and booking backend</h3><p class="cv-meta">Go 1.25 · Gin · PostgreSQL 17 · Redis 7</p></div>
+      <ul class="log">
+        <li>Held seats atomically in Redis with a Lua script (900 s TTL, 1800 s safety TTL, 30 s sweeper): no oversell in a 100-goroutine test against a quota of 5 (5 succeeded, 95 rejected).</li>
+        <li>Authentication: email OTP, JWT access tokens, and refresh-token rotation with reuse detection that revokes the whole session family.</li>
+        <li>Idempotent VA/QRIS mock webhooks, HMAC-signed and keyed on provider + event id: 20 parallel deliveries applied once.</li>
+        <li>Hardened and verified: Redis rate limiting, CORS allowlist, security headers, OpenAPI 3.1 (29 paths), GitHub Actions CI, 51 tests (33 unit + 18 integration), k6 p95 58.56 ms at 343 RPS locally.</li>
+      </ul>
+      <p class="cv-links"><a href="https://github.com/khorihutama/kelana-api" target="_blank" rel="noopener">github.com/khorihutama/kelana-api</a> · <a href="https://github.com/khorihutama/kelana-web" target="_blank" rel="noopener">github.com/khorihutama/kelana-web</a></p>
+    </article>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>TumbuhKembang — child development screening</h3><p class="cv-meta">HTML · CSS · JavaScript · GitHub Pages · Live</p></div>
+      <ul class="log">
+        <li>Static, mobile-first screening aid with 108 representative Denver II milestones across four sectors, each with 25th–90th percentile ages.</li>
+        <li>Simplified Denver II scoring with corrected age for premature births; no account, backend, or database, and nothing is sent to a server.</li>
+      </ul>
+      <p class="cv-links"><a href="https://khorihutama.github.io/tumbuh-kembang/" target="_blank" rel="noopener">khorihutama.github.io/tumbuh-kembang</a> · <a href="https://github.com/khorihutama/tumbuh-kembang" target="_blank" rel="noopener">github.com/khorihutama/tumbuh-kembang</a> · <a href="https://bytama.my.id/projects/tumbuh-kembang/" target="_blank" rel="noopener">bytama.my.id/projects/tumbuh-kembang</a></p>
+    </article>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>GajiART — payroll &amp; cash-advance calculator</h3><p class="cv-meta">React · TypeScript · Vite · TanStack · Zod · Live</p></div>
+      <ul class="log">
+        <li>Accrues a household assistant&#39;s pay per calendar day and carries cash advances forward as debt into the next month&#39;s opening balance.</li>
+        <li>Runs entirely in the browser with localStorage and validated JSON export/import; the salary engine is covered by Vitest unit tests.</li>
+      </ul>
+      <p class="cv-links"><a href="https://gaji-art.bytama.my.id/" target="_blank" rel="noopener">gaji-art.bytama.my.id</a> · <a href="https://github.com/khorihutama/gaji-art" target="_blank" rel="noopener">github.com/khorihutama/gaji-art</a> · <a href="https://bytama.my.id/projects/gaji-art/" target="_blank" rel="noopener">bytama.my.id/projects/gaji-art</a></p>
+    </article>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Viewfinder — Windows capture card viewer</h3><p class="cv-meta">Go · Direct3D 11 · ADB · In development</p></div>
+      <ul class="log">
+        <li>Developing a Windows application in Go to display video capture card input using Direct3D 11 and NV12 rendering.</li>
+        <li>Exploring Android device input forwarding through ADB integration.</li>
+      </ul>
+      <p class="cv-links"><a href="https://github.com/khorihutama/viewfinder-go" target="_blank" rel="noopener">github.com/khorihutama/viewfinder-go</a></p>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-education">
+    <h2 id="h-education">Education</h2>
+    <article class="cv-item">
+      <div class="cv-item-head"><h3>Universitas Sebelas Maret, Indonesia</h3><p class="cv-meta">Bachelor of Computer Science · 2015 – 2019</p></div>
+    </article>
+  </section>
+
+  <section aria-labelledby="h-certifications">
+    <h2 id="h-certifications">Certifications</h2>
+    <ul class="log">
+      <li>Alibaba Cloud — ACA Cloud Security Certification (Oct 2024)</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-languages">
+    <h2 id="h-languages">Languages</h2>
+    <ul class="log">
+      <li>Indonesian — Native</li>
+      <li>English — Professional Working Proficiency</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="../">khorihutama.github.io</a> · <a href="https://bytama.my.id/">bytama.my.id</a> · <a href="https://blog.bytama.my.id/">blog</a>
+</footer>
+
+<script>
+  (function () {
+    var b = document.getElementById('print');
+    b.hidden = false;
+    b.addEventListener('click', function () { window.print(); });
+  })();
+</script>
 </body>
 </html>
